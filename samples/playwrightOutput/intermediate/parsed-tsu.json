@@ -1,0 +1,790 @@
+{
+  "metadata": {
+    "name": "ECommerce_Regression_Suite",
+    "version": "16.0",
+    "exportDate": "2026-03-10T10:30:00"
+  },
+  "modules": [
+    {
+      "name": "LoginPage",
+      "technicalType": "HtmlDocument",
+      "url": "https://demo-store.example.com/login",
+      "elements": [
+        {
+          "name": "UsernameField",
+          "toscaType": "HtmlInputText",
+          "elementType": "input",
+          "locators": {
+            "id": "username",
+            "type": "text",
+            "placeholder": "Enter your email"
+          }
+        },
+        {
+          "name": "PasswordField",
+          "toscaType": "HtmlInputPassword",
+          "elementType": "input",
+          "locators": {
+            "id": "password",
+            "type": "password",
+            "placeholder": "Enter your password"
+          }
+        },
+        {
+          "name": "LoginButton",
+          "toscaType": "HtmlButton",
+          "elementType": "button",
+          "locators": {
+            "id": "btn-login",
+            "text": "Sign In"
+          }
+        },
+        {
+          "name": "ErrorMessage",
+          "toscaType": "HtmlDiv",
+          "elementType": "div",
+          "locators": {
+            "class": "error-message",
+            "id": "login-error"
+          }
+        },
+        {
+          "name": "RememberMeCheckbox",
+          "toscaType": "HtmlInputCheckbox",
+          "elementType": "checkbox",
+          "locators": {
+            "id": "remember-me"
+          }
+        },
+        {
+          "name": "ForgotPasswordLink",
+          "toscaType": "HtmlLink",
+          "elementType": "link",
+          "locators": {
+            "text": "Forgot Password?",
+            "href": "/forgot-password"
+          }
+        }
+      ]
+    },
+    {
+      "name": "HomePage",
+      "technicalType": "HtmlDocument",
+      "url": "https://demo-store.example.com/home",
+      "elements": [
+        {
+          "name": "WelcomeMessage",
+          "toscaType": "HtmlHeading",
+          "elementType": "heading",
+          "locators": {
+            "id": "welcome-msg",
+            "tag": "h1"
+          }
+        },
+        {
+          "name": "SearchBox",
+          "toscaType": "HtmlInputText",
+          "elementType": "input",
+          "locators": {
+            "id": "search-input",
+            "placeholder": "Search products..."
+          }
+        },
+        {
+          "name": "SearchButton",
+          "toscaType": "HtmlButton",
+          "elementType": "button",
+          "locators": {
+            "id": "search-btn",
+            "text": "Search"
+          }
+        },
+        {
+          "name": "CartIcon",
+          "toscaType": "HtmlLink",
+          "elementType": "link",
+          "locators": {
+            "id": "cart-icon",
+            "class": "nav-cart"
+          }
+        },
+        {
+          "name": "CartCount",
+          "toscaType": "HtmlSpan",
+          "elementType": "span",
+          "locators": {
+            "id": "cart-count",
+            "class": "badge"
+          }
+        },
+        {
+          "name": "ProfileDropdown",
+          "toscaType": "HtmlButton",
+          "elementType": "button",
+          "locators": {
+            "id": "profile-dropdown"
+          }
+        },
+        {
+          "name": "LogoutLink",
+          "toscaType": "HtmlLink",
+          "elementType": "link",
+          "locators": {
+            "id": "logout-link",
+            "text": "Logout"
+          }
+        }
+      ]
+    },
+    {
+      "name": "ProductPage",
+      "technicalType": "HtmlDocument",
+      "url": "https://demo-store.example.com/products",
+      "elements": [
+        {
+          "name": "ProductName",
+          "toscaType": "HtmlHeading",
+          "elementType": "heading",
+          "locators": {
+            "id": "product-title",
+            "tag": "h2"
+          }
+        },
+        {
+          "name": "ProductPrice",
+          "toscaType": "HtmlSpan",
+          "elementType": "span",
+          "locators": {
+            "id": "product-price",
+            "class": "price-tag"
+          }
+        },
+        {
+          "name": "QuantityInput",
+          "toscaType": "HtmlInputText",
+          "elementType": "input",
+          "locators": {
+            "id": "quantity",
+            "type": "number"
+          }
+        },
+        {
+          "name": "AddToCartButton",
+          "toscaType": "HtmlButton",
+          "elementType": "button",
+          "locators": {
+            "id": "add-to-cart",
+            "text": "Add to Cart"
+          }
+        },
+        {
+          "name": "SuccessMessage",
+          "toscaType": "HtmlDiv",
+          "elementType": "div",
+          "locators": {
+            "class": "success-toast",
+            "id": "success-msg"
+          }
+        }
+      ]
+    },
+    {
+      "name": "CartPage",
+      "technicalType": "HtmlDocument",
+      "url": "https://demo-store.example.com/cart",
+      "elements": [
+        {
+          "name": "CartItemsList",
+          "toscaType": "HtmlTable",
+          "elementType": "table",
+          "locators": {
+            "id": "cart-items"
+          }
+        },
+        {
+          "name": "TotalPrice",
+          "toscaType": "HtmlSpan",
+          "elementType": "span",
+          "locators": {
+            "id": "total-price",
+            "class": "cart-total"
+          }
+        },
+        {
+          "name": "CheckoutButton",
+          "toscaType": "HtmlButton",
+          "elementType": "button",
+          "locators": {
+            "id": "checkout-btn",
+            "text": "Proceed to Checkout"
+          }
+        },
+        {
+          "name": "RemoveItemButton",
+          "toscaType": "HtmlButton",
+          "elementType": "button",
+          "locators": {
+            "class": "remove-item",
+            "text": "Remove"
+          }
+        },
+        {
+          "name": "EmptyCartMessage",
+          "toscaType": "HtmlDiv",
+          "elementType": "div",
+          "locators": {
+            "id": "empty-cart-msg",
+            "text": "Your cart is empty"
+          }
+        }
+      ]
+    },
+    {
+      "name": "CheckoutPage",
+      "technicalType": "HtmlDocument",
+      "url": "https://demo-store.example.com/checkout",
+      "elements": [
+        {
+          "name": "FirstNameField",
+          "toscaType": "HtmlInputText",
+          "elementType": "input",
+          "locators": {
+            "id": "first-name",
+            "placeholder": "First Name"
+          }
+        },
+        {
+          "name": "LastNameField",
+          "toscaType": "HtmlInputText",
+          "elementType": "input",
+          "locators": {
+            "id": "last-name",
+            "placeholder": "Last Name"
+          }
+        },
+        {
+          "name": "AddressField",
+          "toscaType": "HtmlInputText",
+          "elementType": "input",
+          "locators": {
+            "id": "address",
+            "placeholder": "Street Address"
+          }
+        },
+        {
+          "name": "CityField",
+          "toscaType": "HtmlInputText",
+          "elementType": "input",
+          "locators": {
+            "id": "city",
+            "placeholder": "City"
+          }
+        },
+        {
+          "name": "ZipCodeField",
+          "toscaType": "HtmlInputText",
+          "elementType": "input",
+          "locators": {
+            "id": "zipcode",
+            "placeholder": "ZIP Code"
+          }
+        },
+        {
+          "name": "PlaceOrderButton",
+          "toscaType": "HtmlButton",
+          "elementType": "button",
+          "locators": {
+            "id": "place-order-btn",
+            "text": "Place Order"
+          }
+        },
+        {
+          "name": "OrderConfirmation",
+          "toscaType": "HtmlDiv",
+          "elementType": "div",
+          "locators": {
+            "id": "order-confirmation",
+            "class": "confirmation-box"
+          }
+        },
+        {
+          "name": "OrderNumber",
+          "toscaType": "HtmlSpan",
+          "elementType": "span",
+          "locators": {
+            "id": "order-number"
+          }
+        }
+      ]
+    }
+  ],
+  "testData": [
+    {
+      "name": "ValidCredentials",
+      "parameters": {
+        "Username": "testuser@example.com",
+        "Password": "Test@12345"
+      }
+    },
+    {
+      "name": "InvalidCredentials",
+      "parameters": {
+        "Username": "invalid@example.com",
+        "Password": "WrongPassword"
+      }
+    },
+    {
+      "name": "ProductData",
+      "parameters": {
+        "ProductName": "Wireless Bluetooth Headphones",
+        "Quantity": "2",
+        "ExpectedPrice": "$49.99"
+      }
+    },
+    {
+      "name": "ShippingInfo",
+      "parameters": {
+        "FirstName": "John",
+        "LastName": "Doe",
+        "Address": "123 Test Street",
+        "City": "Testville",
+        "ZipCode": "12345"
+      }
+    },
+    {
+      "name": "SearchData",
+      "parameters": {
+        "SearchTerm": "Headphones"
+      }
+    }
+  ],
+  "testCases": [
+    {
+      "name": "TC001_Successful_Login",
+      "description": "Verify user can login with valid credentials",
+      "priority": "High",
+      "status": "Active",
+      "steps": [
+        {
+          "order": 1,
+          "module": "LoginPage",
+          "action": "Navigate",
+          "description": "Open the login page",
+          "actionType": "Navigate",
+          "target": "Url",
+          "value": ""
+        },
+        {
+          "order": 2,
+          "module": "LoginPage",
+          "action": "Input",
+          "description": "Enter valid username",
+          "actionType": "Fill",
+          "target": "UsernameField",
+          "value": "testuser@example.com"
+        },
+        {
+          "order": 3,
+          "module": "LoginPage",
+          "action": "Input",
+          "description": "Enter valid password",
+          "actionType": "Fill",
+          "target": "PasswordField",
+          "value": "Test@12345"
+        },
+        {
+          "order": 4,
+          "module": "LoginPage",
+          "action": "Click",
+          "description": "Click the login button",
+          "actionType": "Click",
+          "target": "LoginButton",
+          "value": ""
+        },
+        {
+          "order": 5,
+          "module": "HomePage",
+          "action": "Verify",
+          "description": "Verify welcome message is displayed",
+          "actionType": "VerifyVisible",
+          "target": "WelcomeMessage",
+          "value": ""
+        }
+      ]
+    },
+    {
+      "name": "TC002_Failed_Login_Invalid_Credentials",
+      "description": "Verify error message on invalid login attempt",
+      "priority": "High",
+      "status": "Active",
+      "steps": [
+        {
+          "order": 1,
+          "module": "LoginPage",
+          "action": "Navigate",
+          "description": "Open the login page",
+          "actionType": "Navigate",
+          "target": "Url",
+          "value": ""
+        },
+        {
+          "order": 2,
+          "module": "LoginPage",
+          "action": "Input",
+          "description": "Enter invalid username",
+          "actionType": "Fill",
+          "target": "UsernameField",
+          "value": "invalid@example.com"
+        },
+        {
+          "order": 3,
+          "module": "LoginPage",
+          "action": "Input",
+          "description": "Enter invalid password",
+          "actionType": "Fill",
+          "target": "PasswordField",
+          "value": "WrongPassword"
+        },
+        {
+          "order": 4,
+          "module": "LoginPage",
+          "action": "Click",
+          "description": "Click the login button",
+          "actionType": "Click",
+          "target": "LoginButton",
+          "value": ""
+        },
+        {
+          "order": 5,
+          "module": "LoginPage",
+          "action": "Verify",
+          "description": "Verify error message is displayed",
+          "actionType": "VerifyVisible",
+          "target": "ErrorMessage",
+          "value": ""
+        }
+      ]
+    },
+    {
+      "name": "TC003_Search_And_Add_To_Cart",
+      "description": "Search for a product and add it to shopping cart",
+      "priority": "Medium",
+      "status": "Active",
+      "steps": [
+        {
+          "order": 1,
+          "module": "LoginPage",
+          "action": "Navigate",
+          "description": "Open the login page",
+          "actionType": "Navigate",
+          "target": "Url",
+          "value": ""
+        },
+        {
+          "order": 2,
+          "module": "LoginPage",
+          "action": "Input",
+          "description": "Enter username",
+          "actionType": "Fill",
+          "target": "UsernameField",
+          "value": "testuser@example.com"
+        },
+        {
+          "order": 3,
+          "module": "LoginPage",
+          "action": "Input",
+          "description": "Enter password",
+          "actionType": "Fill",
+          "target": "PasswordField",
+          "value": "Test@12345"
+        },
+        {
+          "order": 4,
+          "module": "LoginPage",
+          "action": "Click",
+          "description": "Click login",
+          "actionType": "Click",
+          "target": "LoginButton",
+          "value": ""
+        },
+        {
+          "order": 5,
+          "module": "HomePage",
+          "action": "Input",
+          "description": "Enter search term",
+          "actionType": "Fill",
+          "target": "SearchBox",
+          "value": "Headphones"
+        },
+        {
+          "order": 6,
+          "module": "HomePage",
+          "action": "Click",
+          "description": "Click search button",
+          "actionType": "Click",
+          "target": "SearchButton",
+          "value": ""
+        },
+        {
+          "order": 7,
+          "module": "ProductPage",
+          "action": "Verify",
+          "description": "Verify product is found",
+          "actionType": "VerifyVisible",
+          "target": "ProductName",
+          "value": ""
+        },
+        {
+          "order": 8,
+          "module": "ProductPage",
+          "action": "Input",
+          "description": "Set quantity",
+          "actionType": "Fill",
+          "target": "QuantityInput",
+          "value": "2"
+        },
+        {
+          "order": 9,
+          "module": "ProductPage",
+          "action": "Click",
+          "description": "Add product to cart",
+          "actionType": "Click",
+          "target": "AddToCartButton",
+          "value": ""
+        },
+        {
+          "order": 10,
+          "module": "ProductPage",
+          "action": "Verify",
+          "description": "Verify success message",
+          "actionType": "VerifyVisible",
+          "target": "SuccessMessage",
+          "value": ""
+        }
+      ]
+    },
+    {
+      "name": "TC004_Complete_Checkout",
+      "description": "End-to-end checkout flow from cart to order confirmation",
+      "priority": "High",
+      "status": "Active",
+      "steps": [
+        {
+          "order": 1,
+          "module": "LoginPage",
+          "action": "Navigate",
+          "description": "Open the login page",
+          "actionType": "Navigate",
+          "target": "Url",
+          "value": ""
+        },
+        {
+          "order": 2,
+          "module": "LoginPage",
+          "action": "Input",
+          "description": "Enter username",
+          "actionType": "Fill",
+          "target": "UsernameField",
+          "value": "testuser@example.com"
+        },
+        {
+          "order": 3,
+          "module": "LoginPage",
+          "action": "Input",
+          "description": "Enter password",
+          "actionType": "Fill",
+          "target": "PasswordField",
+          "value": "Test@12345"
+        },
+        {
+          "order": 4,
+          "module": "LoginPage",
+          "action": "Click",
+          "description": "Click login",
+          "actionType": "Click",
+          "target": "LoginButton",
+          "value": ""
+        },
+        {
+          "order": 5,
+          "module": "HomePage",
+          "action": "Click",
+          "description": "Go to cart",
+          "actionType": "Click",
+          "target": "CartIcon",
+          "value": ""
+        },
+        {
+          "order": 6,
+          "module": "CartPage",
+          "action": "Verify",
+          "description": "Verify cart has items",
+          "actionType": "VerifyVisible",
+          "target": "CartItemsList",
+          "value": ""
+        },
+        {
+          "order": 7,
+          "module": "CartPage",
+          "action": "Click",
+          "description": "Proceed to checkout",
+          "actionType": "Click",
+          "target": "CheckoutButton",
+          "value": ""
+        },
+        {
+          "order": 8,
+          "module": "CheckoutPage",
+          "action": "Input",
+          "description": "Enter first name",
+          "actionType": "Fill",
+          "target": "FirstNameField",
+          "value": "John"
+        },
+        {
+          "order": 9,
+          "module": "CheckoutPage",
+          "action": "Input",
+          "description": "Enter last name",
+          "actionType": "Fill",
+          "target": "LastNameField",
+          "value": "Doe"
+        },
+        {
+          "order": 10,
+          "module": "CheckoutPage",
+          "action": "Input",
+          "description": "Enter address",
+          "actionType": "Fill",
+          "target": "AddressField",
+          "value": "123 Test Street"
+        },
+        {
+          "order": 11,
+          "module": "CheckoutPage",
+          "action": "Input",
+          "description": "Enter city",
+          "actionType": "Fill",
+          "target": "CityField",
+          "value": "Testville"
+        },
+        {
+          "order": 12,
+          "module": "CheckoutPage",
+          "action": "Input",
+          "description": "Enter zip code",
+          "actionType": "Fill",
+          "target": "ZipCodeField",
+          "value": "12345"
+        },
+        {
+          "order": 13,
+          "module": "CheckoutPage",
+          "action": "Click",
+          "description": "Place order",
+          "actionType": "Click",
+          "target": "PlaceOrderButton",
+          "value": ""
+        },
+        {
+          "order": 14,
+          "module": "CheckoutPage",
+          "action": "Verify",
+          "description": "Verify order confirmation",
+          "actionType": "VerifyVisible",
+          "target": "OrderConfirmation",
+          "value": ""
+        },
+        {
+          "order": 15,
+          "module": "CheckoutPage",
+          "action": "Verify",
+          "description": "Verify order number is shown",
+          "actionType": "VerifyVisible",
+          "target": "OrderNumber",
+          "value": ""
+        }
+      ]
+    },
+    {
+      "name": "TC005_User_Logout",
+      "description": "Verify user can successfully logout",
+      "priority": "Medium",
+      "status": "Active",
+      "steps": [
+        {
+          "order": 1,
+          "module": "LoginPage",
+          "action": "Navigate",
+          "description": "Open the login page",
+          "actionType": "Navigate",
+          "target": "Url",
+          "value": ""
+        },
+        {
+          "order": 2,
+          "module": "LoginPage",
+          "action": "Input",
+          "description": "Enter username",
+          "actionType": "Fill",
+          "target": "UsernameField",
+          "value": "testuser@example.com"
+        },
+        {
+          "order": 3,
+          "module": "LoginPage",
+          "action": "Input",
+          "description": "Enter password",
+          "actionType": "Fill",
+          "target": "PasswordField",
+          "value": "Test@12345"
+        },
+        {
+          "order": 4,
+          "module": "LoginPage",
+          "action": "Click",
+          "description": "Click login",
+          "actionType": "Click",
+          "target": "LoginButton",
+          "value": ""
+        },
+        {
+          "order": 5,
+          "module": "HomePage",
+          "action": "Verify",
+          "description": "Verify home page loaded",
+          "actionType": "VerifyVisible",
+          "target": "WelcomeMessage",
+          "value": ""
+        },
+        {
+          "order": 6,
+          "module": "HomePage",
+          "action": "Click",
+          "description": "Open profile menu",
+          "actionType": "Click",
+          "target": "ProfileDropdown",
+          "value": ""
+        },
+        {
+          "order": 7,
+          "module": "HomePage",
+          "action": "Click",
+          "description": "Click logout",
+          "actionType": "Click",
+          "target": "LogoutLink",
+          "value": ""
+        },
+        {
+          "order": 8,
+          "module": "LoginPage",
+          "action": "Verify",
+          "description": "Verify redirected to login page",
+          "actionType": "VerifyVisible",
+          "target": "LoginButton",
+          "value": ""
+        }
+      ]
+    }
+  ]
+}

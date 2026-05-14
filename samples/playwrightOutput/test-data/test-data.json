@@ -1,0 +1,25 @@
+{
+  "ValidCredentials": {
+    "Username": "testuser@example.com",
+    "Password": "Test@12345"
+  },
+  "InvalidCredentials": {
+    "Username": "invalid@example.com",
+    "Password": "WrongPassword"
+  },
+  "ProductData": {
+    "ProductName": "Wireless Bluetooth Headphones",
+    "Quantity": "2",
+    "ExpectedPrice": "$49.99"
+  },
+  "ShippingInfo": {
+    "FirstName": "John",
+    "LastName": "Doe",
+    "Address": "123 Test Street",
+    "City": "Testville",
+    "ZipCode": "12345"
+  },
+  "SearchData": {
+    "SearchTerm": "Headphones"
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "name": "ecommerce-regression-suite",
+  "version": "1.0.0",
+  "description": "Playwright tests migrated from TOSCA suite: ECommerce_Regression_Suite",
+  "scripts": {
+    "test": "npx playwright test",
+    "test:headed": "npx playwright test --headed",
+    "test:ui": "npx playwright test --ui",
+    "test:debug": "npx playwright test --debug",
+    "report": "npx playwright show-report"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.40.0"
+  }
+}
